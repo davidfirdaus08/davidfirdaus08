@@ -3,6 +3,7 @@ import json
 import os
 import random
 import re
+import time
 from pathlib import Path
 from urllib.parse import quote
 
@@ -58,6 +59,12 @@ def play(state, title, user):
     cell = int(match.group(1)) - 1
     if state["over"] or state["board"][cell]:
         return "Kotak itu sudah tidak tersedia. Refresh profil lalu coba lagi."
+
+    # Anti-spam: satu pemain hanya boleh melangkah sekali per menit
+    last = state.setdefault("last", {})
+    if time.time() - last.get(user, 0) < 60:
+        return "Tunggu 1 menit sebelum melangkah lagi ya."
+    last[user] = time.time()
 
     board = state["board"]
     board[cell] = "X"
