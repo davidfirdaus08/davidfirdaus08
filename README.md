@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:F7DF1E&height=200&section=header&text=David%20Firdaus&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20UI%20Designer&descAlignY=57" width="100%" alt="David Firdaus" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7DF1E&center=true&vCenter=true&width=600&height=50&lines=Web+Developer+%F0%9F%92%BB;UI+Designer+%F0%9F%8E%A8;Informatics+Student+%F0%9F%8E%93;Tech+Enthusiast+%E2%9A%99%EF%B8%8F" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7DF1E&center=true&vCenter=true&width=600&height=50&lines=Web+Developer;UI+Designer;Informatics+Student;Tech+Enthusiast" alt="Typing SVG" />
 
 [![Portofolio](https://img.shields.io/badge/Portofolio-F7DF1E?style=for-the-badge&logo=googlechrome&logoColor=black)](https://davidfirdaus.web.id/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/david-firdaus-558833437/)
@@ -17,18 +17,18 @@
 
 ---
 
-## 👋 Halo, saya David!
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%23E3B341" width="24" height="24" align="center" alt="" /> Halo, saya David!
 
-🎓 **Mahasiswa Teknik Informatika** dari Majalengka, Jawa Barat. Saya menikmati proses mengubah ide menjadi produk digital yang cepat, responsif, dan mudah digunakan.
+<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **Mahasiswa Teknik Informatika** dari Majalengka, Jawa Barat. Saya menikmati proses mengubah ide menjadi produk digital yang cepat, responsif, dan mudah digunakan.
 
-- 🌱 **Sedang mendalami:** Python, C++, Web Development (PHP, MySQL)
-- 🛠️ **Fokus saat ini:** Web App, Sistem Informasi, Telegram Bot, dan REST API
-- 💡 **Prinsip kerja:** Teknologi terbaik adalah teknologi yang terasa sederhana bagi penggunanya.
-- 🎮 **Hobi:** Nge-game, mengeksplorasi game engine, dan bereksperimen dengan teknologi web
+- <img src="https://api.iconify.design/lucide/sprout.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **Sedang mendalami:** Python, C++, Web Development (PHP, MySQL)
+- <img src="https://api.iconify.design/lucide/wrench.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **Fokus saat ini:** Web App, Sistem Informasi, Telegram Bot, dan REST API
+- <img src="https://api.iconify.design/lucide/lightbulb.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **Prinsip kerja:** Teknologi terbaik adalah teknologi yang terasa sederhana bagi penggunanya.
+- <img src="https://api.iconify.design/lucide/joystick.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **Hobi:** Nge-game, mengeksplorasi game engine, dan bereksperimen dengan teknologi web
 
 ---
 
-## 💻 Tech Stack
+## <img src="https://api.iconify.design/lucide/code-xml.svg?color=%23E3B341" width="24" height="24" align="center" alt="" /> Tech Stack
 
 <div align="center">
 
@@ -49,7 +49,7 @@
 
 ---
 
-## 📊 Statistik GitHub
+## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%23E3B341" width="24" height="24" align="center" alt="" /> Statistik GitHub
 
 <div align="center">
 
@@ -69,28 +69,28 @@
 
 ---
 
-## 🎮 Minigame: Kalahkan Bot Saya!
+## <img src="https://api.iconify.design/lucide/gamepad-2.svg?color=%23E3B341" width="24" height="24" align="center" alt="" /> Minigame: Kalahkan Bot Saya!
 
-Kamu **❌**, bot **⭕**. Klik kotak ⬜, lalu tekan **Submit new issue**. Tunggu sebentar, lalu refresh halaman ini.
+Kamu <img src="https://api.iconify.design/lucide/x.svg?color=%23E3B341" width="18" height="18" align="center" alt="" />, bot <img src="https://api.iconify.design/lucide/circle.svg?color=%2358A6FF" width="18" height="18" align="center" alt="" />. Klik salah satu kotak <img src="https://api.iconify.design/lucide/square.svg?color=%238B949E" width="18" height="18" align="center" alt="" />, lalu tekan **Submit new issue**. Tunggu sebentar, lalu refresh halaman ini.
 
 <!-- TTT:START -->
 <div align="center">
 
 | | | |
 |:-:|:-:|:-:|
-| [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C1&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C2&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C3&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) |
-| ⭕ | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C5&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C6&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) |
-| [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C7&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | ❌ | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C9&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) |
+| [<img src="https://api.iconify.design/lucide/square.svg?color=%238B949E" width="32" height="32" align="center" alt="Pilih kotak 1" />](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C1&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | [<img src="https://api.iconify.design/lucide/square.svg?color=%238B949E" width="32" height="32" align="center" alt="Pilih kotak 2" />](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C2&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | [<img src="https://api.iconify.design/lucide/square.svg?color=%238B949E" width="32" height="32" align="center" alt="Pilih kotak 3" />](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C3&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) |
+| <img src="https://api.iconify.design/lucide/circle.svg?color=%2358A6FF" width="32" height="32" align="center" alt="O" /> | [<img src="https://api.iconify.design/lucide/square.svg?color=%238B949E" width="32" height="32" align="center" alt="Pilih kotak 5" />](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C5&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | [<img src="https://api.iconify.design/lucide/square.svg?color=%238B949E" width="32" height="32" align="center" alt="Pilih kotak 6" />](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C6&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) |
+| [<img src="https://api.iconify.design/lucide/square.svg?color=%238B949E" width="32" height="32" align="center" alt="Pilih kotak 7" />](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C7&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | <img src="https://api.iconify.design/lucide/x.svg?color=%23E3B341" width="32" height="32" align="center" alt="X" /> | [<img src="https://api.iconify.design/lucide/square.svg?color=%238B949E" width="32" height="32" align="center" alt="Pilih kotak 9" />](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C9&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) |
 
 **Langkah terakhir: @davidfirdaus08 di kotak 8. Giliran berikutnya!**
 
-🏆 Pengunjung: **0** · 🤖 Bot: **0** · 🤝 Seri: **0**
+<img src="https://api.iconify.design/lucide/trophy.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> Pengunjung: **0** · <img src="https://api.iconify.design/lucide/bot.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> Bot: **0** · <img src="https://api.iconify.design/lucide/handshake.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> Seri: **0**
 
 </div>
 <!-- TTT:END -->
 
 <details>
-<summary><b>🧠 Bonus: Tebak output kode ini</b></summary>
+<summary><b><img src="https://api.iconify.design/lucide/brain.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> Bonus: Tebak output kode ini</b></summary>
 
 ```js
 console.log(typeof null);
@@ -106,16 +106,16 @@ Hasilnya `"object"`. Ini bug lama JavaScript yang dipertahankan demi kompatibili
 
 ---
 
-## 🚀 Proyek Unggulan
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23E3B341" width="24" height="24" align="center" alt="" /> Proyek Unggulan
 
 | Proyek | Deskripsi | Link |
 |:--|:--|:--:|
-| 📖 **Portofolio** | Website portofolio personal | [Buka](https://davidfirdaus.web.id/) |
-| 🔗 **DF Links** | Aplikasi penyingkat tautan | [Buka](https://dflinks.pages.dev) |
-| 🚗 **SEREIN MILES** | Game endless driving 3D | [Main](https://game.v5dflinks.my.id/SEREIN-MILES/) |
-| ⚔️ **Magic Swordmaster** | Game aksi petualangan | [Main](https://game.v5dflinks.my.id/magic_swordmaster/) |
-| 💸 **RUPIAH RUSH** | Game arcade grafik rupiah | [Main](https://game.v5dflinks.my.id/RUPIAH-RUSH/) |
-| 📮 **Aspirasi UNMA** | Kirim aspirasi secara anonim | [Buka](https://mpm.unma.ac.id/aspirasi/) |
+| <img src="https://api.iconify.design/lucide/book-open.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **Portofolio** | Website portofolio personal | [Buka](https://davidfirdaus.web.id/) |
+| <img src="https://api.iconify.design/lucide/link.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **DF Links** | Aplikasi penyingkat tautan | [Buka](https://dflinks.pages.dev) |
+| <img src="https://api.iconify.design/lucide/car.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **SEREIN MILES** | Game endless driving 3D | [Main](https://game.v5dflinks.my.id/SEREIN-MILES/) |
+| <img src="https://api.iconify.design/lucide/swords.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **Magic Swordmaster** | Game aksi petualangan | [Main](https://game.v5dflinks.my.id/magic_swordmaster/) |
+| <img src="https://api.iconify.design/lucide/banknote.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **RUPIAH RUSH** | Game arcade grafik rupiah | [Main](https://game.v5dflinks.my.id/RUPIAH-RUSH/) |
+| <img src="https://api.iconify.design/lucide/send.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **Aspirasi UNMA** | Kirim aspirasi secara anonim | [Buka](https://mpm.unma.ac.id/aspirasi/) |
 
 ---
 
