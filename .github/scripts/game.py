@@ -69,9 +69,9 @@ def play(state, title, user):
     if end:
         state["over"] = True
         state["score"][end] += 1
-        text = {"X": f"🎉 @{user} menang!",
-                "O": f"🤖 Bot menang melawan @{user}.",
-                "draw": f"🤝 Seri! Langkah terakhir oleh @{user}."}[end]
+        text = {"X": f"@{user} menang!",
+                "O": f"Bot menang melawan @{user}.",
+                "draw": f"Seri! Langkah terakhir oleh @{user}."}[end]
     else:
         text = f"Langkah terakhir: @{user} di kotak {cell + 1}. Giliran berikutnya!"
     state["message"] = text
@@ -83,22 +83,29 @@ def link(title):
     return f"https://github.com/{REPO}/issues/new?title={quote(title)}&body={body}"
 
 
+def icon(name, color="E3B341", size=18, alt=""):
+    return (f'<img src="https://api.iconify.design/lucide/{name}.svg?color=%23{color}" '
+            f'width="{size}" height="{size}" align="center" alt="{alt}" />')
+
+
 def render(state):
     cells = []
     for i, v in enumerate(state["board"]):
         if v:
-            cells.append("❌" if v == "X" else "⭕")
+            cells.append(icon("x", "E3B341", 32, "X") if v == "X"
+                         else icon("circle", "58A6FF", 32, "O"))
         elif state["over"]:
-            cells.append("➖")
+            cells.append(icon("minus", "8B949E", 32, "kosong"))
         else:
-            cells.append(f"[⬜]({link(f'ttt|move|{i + 1}')})")
+            square = icon("square", "8B949E", 32, f"Pilih kotak {i + 1}")
+            cells.append(f"[{square}]({link(f'ttt|move|{i + 1}')})")
     s = state["score"]
     out = ['<div align="center">', "", "| | | |", "|:-:|:-:|:-:|"]
     out += [f"| {' | '.join(cells[r:r + 3])} |" for r in (0, 3, 6)]
     out += ["", f"**{state['message']}**", ""]
     if state["over"]:
-        out += [f"[🔄 Main lagi]({link('ttt|new')})", ""]
-    out += [f"🏆 Pengunjung: **{s['X']}** · 🤖 Bot: **{s['O']}** · 🤝 Seri: **{s['draw']}**",
+        out += [f"{icon('rotate-ccw')} [Main lagi]({link('ttt|new')})", ""]
+    out += [f"{icon('trophy')} Pengunjung: **{s['X']}** · {icon('bot')} Bot: **{s['O']}** · {icon('handshake')} Seri: **{s['draw']}**",
             "", "</div>"]
     return "\n".join(out)
 
