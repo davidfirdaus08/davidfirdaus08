@@ -2,11 +2,11 @@
   "board": [
     "",
     "O",
-    "",
+    "X",
     "O",
     "X",
     "",
-    "",
+    "O",
     "X",
     ""
   ],
@@ -16,5 +16,5 @@
     "O": 0,
     "draw": 0
   },
-  "message": "Langkah terakhir: @davidfirdaus08 di kotak 5. Giliran berikutnya!"
+  "message": "Langkah terakhir: @davidfirdaus08 di kotak 3. Giliran berikutnya!"
 }
