@@ -58,7 +58,7 @@
 
 <img src="https://streak-stats.demolab.com?user=davidfirdaus08&hide_border=true&background=0d1117&ring=F7DF1E&fire=F7DF1E&currStreakLabel=F7DF1E&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Streak GitHub" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=davidfirdaus08&bg_color=0d1117&color=c9d1d9&line=F7DF1E&point=ffffff&area=true&hide_border=true" width="100%" alt="Grafik aktivitas" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=davidfirdaus08&bg_color=0d1117&color=c9d1d9&line=F7DF1E&point=ffffff&area=true&hide_border=true" width="100%" alt="Grafik aktivitas" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davidfirdaus08/davidfirdaus08/output/snake-dark.svg" />
