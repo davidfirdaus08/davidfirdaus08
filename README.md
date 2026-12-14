@@ -78,13 +78,15 @@ Kamu <img src="https://api.iconify.design/lucide/x.svg?color=%23E3B341" width="1
 
 | | | |
 |:-:|:-:|:-:|
-| [<img src="https://api.iconify.design/lucide/square.svg?color=%238B949E" width="32" height="32" align="center" alt="Pilih kotak 1" />](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C1&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | <img src="https://api.iconify.design/lucide/circle.svg?color=%2358A6FF" width="32" height="32" align="center" alt="O" /> | <img src="https://api.iconify.design/lucide/x.svg?color=%23E3B341" width="32" height="32" align="center" alt="X" /> |
-| <img src="https://api.iconify.design/lucide/circle.svg?color=%2358A6FF" width="32" height="32" align="center" alt="O" /> | <img src="https://api.iconify.design/lucide/x.svg?color=%23E3B341" width="32" height="32" align="center" alt="X" /> | [<img src="https://api.iconify.design/lucide/square.svg?color=%238B949E" width="32" height="32" align="center" alt="Pilih kotak 6" />](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C6&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) |
-| <img src="https://api.iconify.design/lucide/circle.svg?color=%2358A6FF" width="32" height="32" align="center" alt="O" /> | <img src="https://api.iconify.design/lucide/x.svg?color=%23E3B341" width="32" height="32" align="center" alt="X" /> | [<img src="https://api.iconify.design/lucide/square.svg?color=%238B949E" width="32" height="32" align="center" alt="Pilih kotak 9" />](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C9&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) |
+| <img src="https://api.iconify.design/lucide/circle.svg?color=%2358A6FF" width="32" height="32" align="center" alt="O" /> | <img src="https://api.iconify.design/lucide/circle.svg?color=%2358A6FF" width="32" height="32" align="center" alt="O" /> | <img src="https://api.iconify.design/lucide/x.svg?color=%23E3B341" width="32" height="32" align="center" alt="X" /> |
+| <img src="https://api.iconify.design/lucide/circle.svg?color=%2358A6FF" width="32" height="32" align="center" alt="O" /> | <img src="https://api.iconify.design/lucide/x.svg?color=%23E3B341" width="32" height="32" align="center" alt="X" /> | <img src="https://api.iconify.design/lucide/minus.svg?color=%238B949E" width="32" height="32" align="center" alt="kosong" /> |
+| <img src="https://api.iconify.design/lucide/circle.svg?color=%2358A6FF" width="32" height="32" align="center" alt="O" /> | <img src="https://api.iconify.design/lucide/x.svg?color=%23E3B341" width="32" height="32" align="center" alt="X" /> | <img src="https://api.iconify.design/lucide/x.svg?color=%23E3B341" width="32" height="32" align="center" alt="X" /> |
 
-**Langkah terakhir: @davidfirdaus08 di kotak 3. Giliran berikutnya!**
+**Bot menang melawan @davidfirdaus08.**
 
-<img src="https://api.iconify.design/lucide/trophy.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> Pengunjung: **0** · <img src="https://api.iconify.design/lucide/bot.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> Bot: **0** · <img src="https://api.iconify.design/lucide/handshake.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> Seri: **0**
+<img src="https://api.iconify.design/lucide/rotate-ccw.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> [Main lagi](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cnew&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.)
+
+<img src="https://api.iconify.design/lucide/trophy.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> Pengunjung: **0** · <img src="https://api.iconify.design/lucide/bot.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> Bot: **1** · <img src="https://api.iconify.design/lucide/handshake.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> Seri: **0**
 
 </div>
 <!-- TTT:END -->

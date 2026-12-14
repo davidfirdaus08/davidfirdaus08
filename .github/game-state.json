@@ -1,6 +1,6 @@
 {
   "board": [
-    "",
+    "O",
     "O",
     "X",
     "O",
@@ -8,13 +8,16 @@
     "",
     "O",
     "X",
-    ""
+    "X"
   ],
-  "over": false,
+  "over": true,
   "score": {
     "X": 0,
-    "O": 0,
+    "O": 1,
     "draw": 0
   },
-  "message": "Langkah terakhir: @davidfirdaus08 di kotak 3. Giliran berikutnya!"
+  "message": "Bot menang melawan @davidfirdaus08.",
+  "last": {
+    "davidfirdaus08": 1797225403.197027
+  }
 }
