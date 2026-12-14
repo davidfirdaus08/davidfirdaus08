@@ -1,0 +1,46 @@
+name: Minigame Tic-Tac-Toe
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  play:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'ttt|')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Jalankan langkah dan simpan
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+          REPLY_FILE: ${{ runner.temp }}/reply.txt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Diulang jika ada pemain lain yang push bersamaan
+          for i in 1 2 3 4 5; do
+            git fetch origin "$BRANCH"
+            git reset --hard "origin/$BRANCH"
+            python3 .github/scripts/game.py
+            git add README.md .github/game-state.json
+            git diff --cached --quiet && exit 0
+            git commit -m "game: update papan"
+            git push origin "HEAD:$BRANCH" && exit 0
+            sleep $((i * 3))
+          done
+          exit 1
+
+      - name: Balas dan tutup issue
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: gh issue close "$NUMBER" --comment "$(cat "$RUNNER_TEMP/reply.txt")"
