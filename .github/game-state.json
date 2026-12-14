@@ -1,0 +1,20 @@
+{
+  "board": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "over": false,
+  "score": {
+    "X": 0,
+    "O": 0,
+    "draw": 0
+  },
+  "message": "Papan baru. Silakan mulai!"
+}
