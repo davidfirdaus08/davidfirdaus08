@@ -110,7 +110,7 @@ Hasilnya `"object"`. Ini bug lama JavaScript yang dipertahankan demi kompatibili
 
 | Proyek | Deskripsi | Link |
 |:--|:--|:--:|
-| <img src="https://api.iconify.design/lucide/book-open.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **Portofolio** | Website portofolio personal | [Buka](https://davidfirdaus.web.id/) |
+| <img src="https://api.iconify.design/lucide/book-open.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **Portofolio** | Website portofolio personal | [Buka](https://davidfirdaus.pages.dev/) |
 | <img src="https://api.iconify.design/lucide/link.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **DF Links** | Aplikasi penyingkat tautan | [Buka](https://dflinks.pages.dev) |
 | <img src="https://api.iconify.design/lucide/car.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **SEREIN MILES** | Game endless driving 3D | [Main](https://game.v5dflinks.my.id/SEREIN-MILES/) |
 | <img src="https://api.iconify.design/lucide/swords.svg?color=%23E3B341" width="18" height="18" align="center" alt="" /> **Magic Swordmaster** | Game aksi petualangan | [Main](https://game.v5dflinks.my.id/magic_swordmaster/) |
