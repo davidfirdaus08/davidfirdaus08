@@ -79,10 +79,10 @@ Kamu **❌**, bot **⭕**. Klik kotak ⬜, lalu tekan **Submit new issue**. Tung
 | | | |
 |:-:|:-:|:-:|
 | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C1&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C2&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C3&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) |
-| [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C4&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C5&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C6&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) |
-| [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C7&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C8&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C9&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) |
+| ⭕ | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C5&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C6&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) |
+| [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C7&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) | ❌ | [⬜](https://github.com/davidfirdaus08/davidfirdaus08/issues/new?title=ttt%7Cmove%7C9&body=Tekan%20%27Submit%20new%20issue%27.%20Judulnya%20jangan%20diubah.) |
 
-**Papan baru. Silakan mulai!**
+**Langkah terakhir: @davidfirdaus08 di kotak 8. Giliran berikutnya!**
 
 🏆 Pengunjung: **0** · 🤖 Bot: **0** · 🤝 Seri: **0**
 

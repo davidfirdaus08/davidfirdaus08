@@ -3,11 +3,11 @@
     "",
     "",
     "",
+    "O",
     "",
     "",
     "",
-    "",
-    "",
+    "X",
     ""
   ],
   "over": false,
@@ -16,5 +16,5 @@
     "O": 0,
     "draw": 0
   },
-  "message": "Papan baru. Silakan mulai!"
+  "message": "Langkah terakhir: @davidfirdaus08 di kotak 8. Giliran berikutnya!"
 }
